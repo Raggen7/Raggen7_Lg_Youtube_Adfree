@@ -1,6 +1,6 @@
 # Raggen7 LG TV YouTube AdFree
 
-**[⬇ Last ned siste versjon / Download latest version](https://github.com/Raggen7/Raggen7_Lg_Youtube_Adfree/releases/latest)** · v2.10.2
+**[⬇ Last ned siste versjon / Download latest version](https://github.com/Raggen7/Raggen7_Lg_Youtube_Adfree/releases/latest)** · v2.10.4
 
 🇳🇴 Norsk · 🇬🇧 [English below](#english)
 
@@ -74,9 +74,3 @@ Next version: download the new Setup file and run it. It detects the old install
 
 ## Help
 Bugs or questions: raggen7@live.no
-
----
-
-Annonsefri YouTube på LG TV – YouTube uten reklame. / Ad-free YouTube app for LG TV – no ads.
-
-#LGTV #NoAds #AdFree #YouTube #LGTVApp #webOS #SmartTV #AnnonsefriYouTube #UtenReklame #ReklamefriTV #Raggen7
