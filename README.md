@@ -2,7 +2,7 @@
 
 **[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Lg_Youtube_Adfree/releases/latest)** · v2.10.4
 
-![Raggen7 LG TV YouTube AdFree, screenshot 1](bilder/skjermbilde_1.webp)
+![Raggen7 LG TV YouTube AdFree, screenshot 1](bilder/rutenett.webp)
 
 🇳🇴 Norsk · 🇬🇧 [English below](#english)
 
