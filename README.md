@@ -1,6 +1,8 @@
 # Raggen7 LG TV YouTube AdFree
 
-**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Lg_Youtube_Adfree/releases/latest)** · v2.10.4
+**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Lg_Youtube_Adfree/releases/latest)** · v2.10.5
+
+[![▶ Video](https://img.shields.io/badge/%E2%96%B6_Video-ff0000?style=for-the-badge)](https://raggen7.github.io/video/lgtv.mp4)
 
 [![📖 Manual](https://img.shields.io/badge/%F0%9F%93%96_Manual-00c8ff?style=for-the-badge)](https://raggen7.github.io/lgtv_manual.html)
 
@@ -14,8 +16,10 @@ Programmet finner TV-en, installerer appen og holder den i live. Uoffisielt prog
 ## Dette kan programmet
 - Finner TV-en på nettverket og veileder deg gjennom oppsettet
 - Installerer YouTube uten reklame (åpen kildekode)
-- Fornyer Developer Mode automatisk, så appen ikke slutter å virke
+- Fornyer Developer Mode automatisk hver uke, så appen ikke slutter å virke
+- Trykker «Extend» på TV-en for deg, så telleren går tilbake til 999 timer
 - Kan installere andre apper fra egen fil
+- Norsk og engelsk
 
 ### 👉 [Last ned og test Raggen7 LG TV YouTube AdFree](https://github.com/Raggen7/Raggen7_Lg_Youtube_Adfree/releases/latest)
 Prøv det på din egen PC.
@@ -43,8 +47,10 @@ The program finds your TV, installs the app and keeps it working. Unofficial pro
 ## What it does
 - Finds the TV on your network and guides you through the setup
 - Installs ad-free YouTube (open source)
-- Renews Developer Mode automatically, so the app keeps working
+- Renews Developer Mode automatically every week, so the app keeps working
+- Presses "Extend" on the TV for you, so the counter goes back to 999 hours
 - Can install other apps from your own file
+- Norwegian and English
 
 ### 👉 [Download and try Raggen7 LG TV YouTube AdFree](https://github.com/Raggen7/Raggen7_Lg_Youtube_Adfree/releases/latest)
 Try it on your own PC.
